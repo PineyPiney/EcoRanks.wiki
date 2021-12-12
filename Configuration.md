@@ -60,5 +60,7 @@ This is a comprhensive list of all Place Holders:
 * ${player_display} - The Player's name, formatted
 * ${rank} - The Rank's name, unformatted
 * ${rank_display} - The Rank's name, formatted. If this rank has not been defined within LuckPerms, or a display name has not been defined, it will default to the unformatted name
-* ${prefix} - The Rank's prefix. If there is no available prefix, it will be left blank
-* ${suffix} - The Rank's suffix. If there is no available suffix, it will be left blank
+* ${rank_prefix} - The Rank's prefix. If there is no available prefix, it will be left blank
+* ${rank_suffix} - The Rank's suffix. If there is no available suffix, it will be left blank
+
+Additionally, the `&` symbol can be used for formatting text, as [documented by Bukkit](https://dev.bukkit.org/projects/color-chat).
