@@ -14,4 +14,23 @@ Some parts of the config file can be set to apply to all values. These are **ran
 * **global_broadcast** can be true or false, if set true then every player on the server will see the message, if false then only the player who has ranked up will see it.
 * **action_bar** applies only when **global_broadcast** is set to false, is **action_bar** is set true then the message appears on the players action bar.
 
-![Generic Values](https://imgur.com/w9lqppm)
+[Example image](https://imgur.com/iEZpO41)
+
+## Ranks
+
+All ranks are placed within the `ranks:` section of the config file. Each rank has 7 properties:
+* name
+* value
+* server+commands
+
+
+
+Each rank can be referred to within the file by whatever name you wish, however if a name isn't explicitly stated within the rank then the name will default to by its base name within the file
+
+## Place Holders
+
+There are many special phrases that can be used to inject variables into messages and commands in the config files, such as players names, the rank they just reached, etc.
+
+All these phrases follow the same format: **${&lt;variable&gt;}**
+
+For example, if your rankup_message was `${player_display} just reached rank ${rank_display}!` then the message would display the player's and rank's display name, with formatting (Colouring, Bold, Italic etc.)
