@@ -6,26 +6,43 @@ This page will give a detailed explanation on how to use the configuration file.
 
 Upon first running your server with the plugin installed, it will automatically create a config.yml file with some pre-made ranks. These will not be immediately fully functional, because the ranks in the config file will not exist on your server, but if you create the ranks and then give yourself the amount of money needed to trigger them then the plugin will give you the ranks, and trigger the functionality implemented in the config.
 
-## Generic Values
+## Default Values
 
-Some parts of the config file can be set to apply to all values. These are **rankup_message**, **global_broadcast**, and **action_bar**.
+Default values can be set, where if a value is not specified within a rank then it will default to one of these values. The currently available default values are displayed below.
 
 * **rankup_message** is the message put in the chat when the player achieves a new rank.
 * **global_broadcast** can be true or false, if set true then every player on the server will see the message, if false then only the player who has ranked up will see it.
 * **action_bar** applies only when **global_broadcast** is set to false, is **action_bar** is set true then the message appears on the players action bar.
 
-[Example image](https://imgur.com/iEZpO41)
+[Example image](https://imgur.com/NAnOsJp)
+
+
+
 
 ## Ranks
 
 All ranks are placed within the `ranks:` section of the config file. Each rank has 7 properties:
-* name
 * value
-* server+commands
+* name
+* server_commands
+* player_commands
+* rankup_message
+* global_broadcast
+* action_bar
 
+The most important of these is `value`. Without a declaration of value, it will default to 4e38, which is probably useless for you. A simple rank can be made with just this value, defaulting to default values for all it's functionality. The example rank below will give any player the rank **a_rank** upon gaining 150 or more in currency.
 
+[Simple Rank](https://imgur.com/hJfElWc)
 
-Each rank can be referred to within the file by whatever name you wish, however if a name isn't explicitly stated within the rank then the name will default to by its base name within the file
+The `name` variable isn't neccasarily needed, as if a name isn't explicitly stated within the rank then the name will default to the name the rank is referred to by within the file. For example, the plugin with the below config file will attempt to give the player a rank called my_rank. The name My Rank has no effect on the program, but is simply used to help the user navigate the file if they prefer organising the ranks by different names
+
+[Named Rank](https://imgur.com/DT0sWcv)
+
+The variables `server_commands` and `player_commands` are executed from the server and player perspective respectively, and do not require a '/' before them. They are both considered lists, so each command must be on a new line and preceded by a '-'. In the image shown below, the server will give the player a diamond and an iron sword, and the player will say Hello! in the server chat
+
+[Commands](https://imgur.com/AQ6DvtN)
+
+The last three variables are identical to the Default Values, and they will override the default values for only this rank
 
 ## Place Holders
 
@@ -34,3 +51,14 @@ There are many special phrases that can be used to inject variables into message
 All these phrases follow the same format: **${&lt;variable&gt;}**
 
 For example, if your rankup_message was `${player_display} just reached rank ${rank_display}!` then the message would display the player's and rank's display name, with formatting (Colouring, Bold, Italic etc.)
+
+As a general rule, in commands ${player} and ${rank} will be used, whereas in phrases you want to be shown to players ${player_display} and ${rank_display} will be used.
+
+This is a comprhensive list of all Place Holders:
+
+* ${player} - The Player's name, unformatted
+* ${player_display} - The Player's name, formatted
+* ${rank} - The Rank's name, unformatted
+* ${rank_display} - The Rank's name, formatted. If this rank has not been defined within LuckPerms, or a display name has not been defined, it will default to the unformatted name
+* ${prefix} - The Rank's prefix. If there is no available prefix, it will be left blank
+* ${suffix} - The Rank's suffix. If there is no available suffix, it will be left blank
