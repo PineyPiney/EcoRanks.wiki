@@ -54,7 +54,7 @@ For example, if your rankup_message was `${player_display} just reached rank ${r
 
 As a general rule, in commands ${player} and ${rank} will be used, whereas in phrases you want to be shown to players ${player_display} and ${rank_display} will be used.
 
-This is a comprhensive list of all Place Holders:
+This is a comprehensive list of all Place Holders:
 
 * ${player} - The Player's name, unformatted
 * ${player_display} - The Player's name, formatted
