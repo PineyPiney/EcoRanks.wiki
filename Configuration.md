@@ -14,7 +14,7 @@ Default values can be set, where if a value is not specified within a rank then 
 * **global_broadcast** can be true or false, if set true then every player on the server will see the message, if false then only the player who has ranked up will see it.
 * **action_bar** applies only when **global_broadcast** is set to false, is **action_bar** is set true then the message appears on the players action bar.
 
-[Example image](https://imgur.com/NAnOsJp)
+[Example image](https://imgur.com/mRF5vHb)
 
 
 
