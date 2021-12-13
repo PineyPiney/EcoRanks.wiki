@@ -14,7 +14,7 @@ Default values can be set, where if a value is not specified within a rank then 
 * **global_broadcast** can be true or false, if set true then every player on the server will see the message, if false then only the player who has ranked up will see it.
 * **action_bar** applies only when **global_broadcast** is set to false, is **action_bar** is set true then the message appears on the players action bar.
 
-[Example image](https://imgur.com/mRF5vHb)
+[[https://github.com/PineyPiney/Images/blob/main/EcoRanks/Screenshot%202021-12-12%20155717.png]]
 
 
 
@@ -32,15 +32,18 @@ All ranks are placed within the `ranks:` section of the config file. Each rank h
 
 The most important of these is `value`. Without a declaration of value, it will default to 4e38, which is probably useless for you. A simple rank can be made with just this value, defaulting to default values for all it's functionality. The example rank below will give any player the rank **a_rank** upon gaining 150 or more in currency.
 
-[Simple Rank](https://imgur.com/hJfElWc)
+[[https://github.com/PineyPiney/Images/blob/main/EcoRanks/Screenshot%202021-12-12%20163628.png]]
+
 
 The `name` variable isn't neccasarily needed, as if a name isn't explicitly stated within the rank then the name will default to the name the rank is referred to by within the file. For example, the plugin with the below config file will attempt to give the player a rank called my_rank. The name My Rank has no effect on the program, but is simply used to help the user navigate the file if they prefer organising the ranks by different names
 
-[Named Rank](https://imgur.com/DT0sWcv)
+[[https://github.com/PineyPiney/Images/blob/main/EcoRanks/Screenshot%202021-12-12%20164608.png]]
+
 
 The variables `server_commands` and `player_commands` are executed from the server and player perspective respectively, and do not require a '/' before them. They are both considered lists, so each command must be on a new line and preceded by a '-'. In the image shown below, the server will give the player a diamond and an iron sword, and the player will say Hello! in the server chat
 
-[Commands](https://imgur.com/AQ6DvtN)
+[[https://github.com/PineyPiney/Images/blob/main/EcoRanks/Screenshot%202021-12-12%20165428.png]]
+
 
 The last three variables are identical to the Default Values, and they will override the default values for only this rank
 
