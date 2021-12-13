@@ -12,7 +12,7 @@ Default values can be set, where if a value is not specified within a rank then 
 
 * **rankup_message** is the message put in the chat when the player achieves a new rank.
 * **global_broadcast** can be true or false, if set true then every player on the server will see the message, if false then only the player who has ranked up will see it.
-* **action_bar** applies only when **global_broadcast** is set to false, is **action_bar** is set true then the message appears on the players action bar.
+* **action_bar** applies only when **global_broadcast** is set to false, if **action_bar** is set true then the message appears on the players action bar.
 
 [[https://github.com/PineyPiney/Images/blob/main/EcoRanks/Screenshot%202021-12-12%20155717.png]]
 
