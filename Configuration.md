@@ -2,9 +2,13 @@
 
 This page will give a detailed explanation on how to use the configuration file. The file is is located in plugins > EcoRanks > config.yml
 
+
+
 ## Initial state
 
 Upon first running your server with the plugin installed, it will automatically create a config.yml file with some pre-made ranks. These will not be immediately fully functional, because the ranks in the config file will not exist on your server, but if you create the ranks and then give yourself the amount of money needed to trigger them then the plugin will give you the ranks, and trigger the functionality implemented in the config.
+
+
 
 ## Default Values
 
@@ -46,6 +50,13 @@ The variables `server_commands` and `player_commands` are executed from the serv
 
 
 The last three variables are identical to the Default Values, and they will override the default values for only this rank
+
+
+
+## Removing Ranks
+
+If you would like to remove a player's rank when their balance falls below the required value then this can be setup in an identical way to adding the rank. First of all, in the config file the parameter `removable` should be set to true. This can be set as a default value outside of ranks, and it can also be set individually for each rank. All of the rank's parameters except `name` and `value` have counterparts for when the rank is lost, named the same as their counterparts but with an underscore `_` at the end. For example, if you want the player to receive the message 'You lost your rank' when they lose a rank, the value `rankup_message_` should be set to 'You lost your rank'. `rankup_message_`, `global_broadcast_` and `action_bar_` can all have default values set as well.
+
 
 ## Place Holders
 
