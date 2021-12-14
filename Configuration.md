@@ -65,5 +65,12 @@ This is a comprehensive list of all Place Holders:
 * ${rank_display} - The Rank's name, formatted. If this rank has not been defined within LuckPerms, or a display name has not been defined, it will default to the unformatted name
 * ${rank_prefix} - The Rank's prefix. If there is no available prefix, it will be left blank
 * ${rank_suffix} - The Rank's suffix. If there is no available suffix, it will be left blank
+* ${world} - The world the player is int (overworld, nether, end)
+* ${location} - The location of the player formatted as `<x> <y> <z>`, where all numbers are decimal
+* ${LOCATION} - The same as `${location}` but all values are rounded down to integers, useful for placing blocks with commands
+* ${x} / ${y} / ${z} - Get's the decimal value for the corresponding co-ordinate of the player
+* ${X} / ${Y} / ${Z} - Same as above, but rounded down to integers
+
+The co-ordinate-getters can all have simple mathematical expressions (+-*/) performed on them. There should be no spaces between any characters within the curly brackets. For example, to get the block beneath the player would be `${X} ${Y-1} ${Z}`. If both getter and the number are integer values then the returned value will be an integer, otherwise it will be a decimal. This means that if the player's X co-ordinate is 31, then `${X/2}` will return 15 rather than 15.5. 
 
 Additionally, the `&` symbol can be used for formatting text, as [documented by Bukkit](https://dev.bukkit.org/projects/color-chat).
